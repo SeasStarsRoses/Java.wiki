@@ -3,6 +3,7 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Definitions](#1-definitions)
 - [2. Java Database Connectivity (JDBC)](#2-java-database-connectivity-jdbc)
+- [3. Exercise](#3-exercise)
 ***
 # 1. Definitions
 * [Java Database Connectivity (JDBC)](https://en.wikipedia.org/wiki/Java_Database_Connectivity) is an application programming interface (API) for the programming language Java, which defines how a client may access a database.
@@ -13,3 +14,34 @@
 * Extract the package and check out the `readme.txt` in the `subdirectory /demo/programs/`.
 * Create a workspace and add the external JARs `derby.jar` and `derbytools.jar` from the `lib` directory.
 * Run the file `simpleapp.java`.
+***
+# 3. Exercise
+* Write a class `Account` with the attributes integer `number`, String `name`, and Double `money`
+* Write a class DB
+  * The constructor
+    * Shall create a new database with a new table `account`. 
+    * The table should allow only rows with unique (distinct) number. This is an SQL task, not a Java task.
+  * The method `toString()` shall select the table and return a string with the content line by line.
+  * The method `add(Account) shall add an Account to the database.
+  * The method `getName()` shall return the name
+  * The method `getMoney()` shell return the account status.
+  * The method `contains(Account)` 
+    * shall return `true` whan an account with the account number is already in the database and `false` otherwise.
+    * Use the SQL statement `SELECT COUNT(*) from account where number=4711" returns an object of type `ResultSet`. The object contains one line and one column with an integer value. The integer value is `1` when the database table `account` contains a row with the number `4711` and `1` otherwise.
+  * The method `finalize()` shall destroy the database. Check out for desctuctors in Java.
+* Write a class `Test`
+  * Make sure you can insert an account. 
+  * Get and verify the `name` and the `money` from the selected account.
+  * Make sure `toString()` delivers an appropriate content. Store the correct content to a `String` variable so that you can later run the test again and always check for the same result.
+  * Make sure you cannot insert two accounts with the same account number. An exception shall be thrown in this case.
+* Future tasks
+  * Delete an account from the database using the method `delect(Account)`
+  * Change an account
+    * Change the name with a method `changeName(int, String)`
+    * Change the money with a method `changeMoney(int, double)`
+    * Change the name and the money with a method `changeAccount(Account)`
+    * Use a permanent database (for example Derby, MySQL, MariaDB)
+    * Make sure the DB does not accept empty name strings or a number of 0.
+
+
+
