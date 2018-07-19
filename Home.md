@@ -22,12 +22,12 @@
     * Shall create a new database with a new table `account`. 
     * The table should allow only rows with unique (distinct) number. This is an SQL task, not a Java task.
   * The method `toString()` shall select the table and return a string with the content line by line.
-  * The method `add(Account) shall add an Account to the database.
+  * The method `add(Account)` shall add an Account to the database.
   * The method `getName()` shall return the name
   * The method `getMoney()` shell return the account status.
   * The method `contains(Account)` 
     * shall return `true` whan an account with the account number is already in the database and `false` otherwise.
-    * Use the SQL statement `SELECT COUNT(*) from account where number=4711" returns an object of type `ResultSet`. The object contains one line and one column with an integer value. The integer value is `1` when the database table `account` contains a row with the number `4711` and `1` otherwise.
+    * Use the SQL statement `SELECT COUNT(*) from account where number=4711` returns an object of type `ResultSet`. The object contains one line and one column with an integer value. The integer value is `1` when the database table `account` contains a row with the number `4711` and `0` otherwise.
   * The method `finalize()` shall destroy the database. Check out for desctuctors in Java.
 * Write a class `Test`
   * Make sure you can insert an account. 
