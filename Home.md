@@ -3,6 +3,8 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Definitions](#1-definitions)
 - [2. Java Database Connectivity (JDBC)](#2-java-database-connectivity-jdbc)
+  - [2.1 MySQL](#21-mysql)
+  - [2.2 Derby](#22-derby)
 - [3. Exercise](#3-exercise)
 ***
 # 1. Definitions
@@ -10,10 +12,19 @@
 * [Apache Derby](http://db.apache.org/derby/) is an open source relational database implemented entirely in Java and available under the [Apache License, Version 2.0](http://db.apache.org/derby/license.html).
 ***
 # 2. Java Database Connectivity (JDBC)
+# 2.1 MySQL
+* See [How to install MySQL Server on Debian 9](https://serverfault.com/questions/896277/how-to-install-mysql-server-on-debian-9):<br>
+`apt-get install mysql-server mysql-common`
+* See [Debian MySQL wiki](https://wiki.debian.org/MySql)
+* Download [Connector/J](https://dev.mysql.com/downloads/connector/j/). Verify Checksum. Add external `jar` file to the Java Project `Build Path`.
+* Launch Maria DB: `sudo mysql`
+* Create a db: `CREATE DATABASE students;`
+* Try the following [tutorial](http://blog.mclaughlinsoftware.com/2015/04/17/java-mysql-program/)
+# 2.2 Derby
 * [Download](http://db.apache.org/derby/derby_downloads.html) the `bin distribution` of Apache Derby.
 * Extract the package and check out the `readme.txt` in the `subdirectory /demo/programs/`.
 * Create a workspace and add the external JARs `derby.jar` and `derbytools.jar` from the `lib` directory.
-* Run the file `simpleapp.java`.
+* Run the file `simpleapp.java`
 ***
 # 3. Exercise
 * Write a class `Account` with the attributes integer `number`, String `name`, and Double `money`
